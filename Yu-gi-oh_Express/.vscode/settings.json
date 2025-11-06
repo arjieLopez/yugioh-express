@@ -1,0 +1,6 @@
+{
+  // Disable automatic download of JSON schemas from schemastore.org.
+  // Avoids transient "Service Unavailable" diagnostics when the remote
+  // schema server is down or blocked by a proxy.
+  "json.schemaDownload.enable": false
+}
